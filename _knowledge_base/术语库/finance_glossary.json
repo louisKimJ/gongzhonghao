@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "title": "Finance Industry Glossary - 金融行业术语表",
+    "version": "1.0",
+    "last_updated": "2025-11-05",
+    "sectors": ["IBD", "S&T", "Quant", "Consulting", "PE", "VC", "HF"]
+  },
+
+  "IBD": {
+    "sector_name": "Investment Banking Division",
+    "chinese_name": "投资银行部",
+    
+    "roles": {
+      "Analyst": "分析师 - 0-3年,负责财务建模和分析",
+      "Associate": "Associate - 3-6年,管理分析师团队",
+      "VP": "Vice President - 6-9年,主导交易执行",
+      "Director": "董事 - 9-12年,管理交易流程",
+      "MD": "Managing Director - 12年+,拓展客户和业务"
+    },
+
+    "terms": {
+      "IPO": {
+        "full_form": "Initial Public Offering",
+        "chinese": "首次公开募股",
+        "definition": "公司首次向公众发行股票上市",
+        "example": "Airbnb于2020年12月进行IPO"
+      },
+      "M&A": {
+        "full_form": "Mergers and Acquisitions",
+        "chinese": "并购",
+        "definition": "公司合并或收购的交易",
+        "example": "微软收购LinkedIn是一个M&A案例"
+      },
+      "DCF": {
+        "full_form": "Discounted Cash Flow",
+        "chinese": "现金流折现法",
+        "definition": "通过折现未来现金流来估值的方法",
+        "example": "用10%折现率计算公司未来5年的自由现金流"
+      },
+      "LBO": {
+        "full_form": "Leveraged Buyout",
+        "chinese": "杠杆收购",
+        "definition": "使用大量债务收购公司",
+        "example": "KKR在1989年收购RJR Nabisco的经典LBO案例"
+      },
+      "Pitch Book": {
+        "chinese": "提案书",
+        "definition": "向潜在客户展示服务能力的材料",
+        "example": "为潜在IPO客户准备的pitch book包含估值和市场分析"
+      },
+      "Comps": {
+        "full_form": "Comparable Company Analysis",
+        "chinese": "可比公司分析",
+        "definition": "通过对比类似公司的倍数进行估值",
+        "example": "使用科技公司的平均EV/EBITDA倍数估值初创公司"
+      },
+      "EV": {
+        "full_form": "Enterprise Value",
+        "chinese": "企业价值",
+        "definition": "公司市值 + 净债务的总价值",
+        "example": "EV = 市值 + 债务 - 现金"
+      },
+      "EBITDA": {
+        "full_form": "Earnings Before Interest, Taxes, Depreciation and Amortization",
+        "chinese": "息税折旧摊销前利润",
+        "definition": "衡量公司运营盈利能力的指标",
+        "example": "EBITDA = 净利润 + 利息 + 税 + 折旧 + 摊销"
+      },
+      "Underwriting": {
+        "chinese": "承销",
+        "definition": "投行帮助公司发行证券并承担销售风险",
+        "example": "高盛承销了公司的$500M债券发行"
+      },
+      "Roadshow": {
+        "chinese": "路演",
+        "definition": "IPO前管理层向投资者推介公司",
+        "example": "IPO路演历时2周,访问纽约、旧金山、伦敦"
+      }
+    }
+  },
+
+  "S&T": {
+    "sector_name": "Sales & Trading",
+    "chinese_name": "销售与交易",
+    
+    "roles": {
+      "Junior Trader": "初级交易员 - 学习市场,执行小额交易",
+      "Trader": "交易员 - 管理头寸,执行交易策略",
+      "Senior Trader": "高级交易员 - 更大风险授权",
+      "Desk Head": "交易台主管 - 管理整个交易团队"
+    },
+
+    "terms": {
+      "Market Making": {
+        "chinese": "做市",
+        "definition": "提供买卖双向报价,为市场提供流动性",
+        "example": "做市商为股票同时报出买价$100和卖价$100.05"
+      },
+      "Bid-Ask Spread": {
+        "chinese": "买卖价差",
+        "definition": "买价和卖价之间的差额",
+        "example": "Bid $100, Ask $100.10, Spread = $0.10"
+      },
+      "Order Flow": {
+        "chinese": "订单流",
+        "definition": "市场中买卖订单的流动",
+        "example": "大量买单流入推高了股价"
+      },
+      "HFT": {
+        "full_form": "High Frequency Trading",
+        "chinese": "高频交易",
+        "definition": "使用算法在毫秒级别进行大量交易",
+        "example": "HFT公司可能每天执行数百万笔交易"
+      },
+      "Dark Pool": {
+        "chinese": "暗池",
+        "definition": "匿名的私有交易场所",
+        "example": "机构投资者在暗池中交易大额订单以避免影响市场"
+      },
+      "Prop Trading": {
+        "full_form": "Proprietary Trading",
+        "chinese": "自营交易",
+        "definition": "使用公司自有资金进行交易",
+        "example": "银行的自营交易部门用银行资本进行投资"
+      },
+      "VIX": {
+        "full_form": "Volatility Index",
+        "chinese": "波动率指数",
+        "definition": "衡量市场预期波动率的指标,又称'恐慌指数'",
+        "example": "VIX飙升至40,表明市场恐慌情绪"
+      },
+      "Derivatives": {
+        "chinese": "衍生品",
+        "definition": "价值源自标的资产的金融工具",
+        "example": "期权、期货、互换都是衍生品"
+      }
+    }
+  },
+
+  "Quant": {
+    "sector_name": "Quantitative Finance",
+    "chinese_name": "量化金融",
+    
+    "roles": {
+      "Quant Analyst": "量化分析师 - 实现和测试模型",
+      "Quant Researcher": "量化研究员 - 开发新策略",
+      "Quant Developer": "量化开发 - 编写交易系统",
+      "Quant Strategist": "量化策略师 - 领导研究团队"
+    },
+
+    "terms": {
+      "Alpha": {
+        "chinese": "阿尔法",
+        "definition": "超越市场基准的超额收益",
+        "example": "如果市场涨10%,基金涨15%,Alpha为5%"
+      },
+      "Beta": {
+        "chinese": "贝塔",
+        "definition": "资产与市场的相关性",
+        "example": "Beta=1.5表示市场涨1%,股票涨1.5%"
+      },
+      "Sharpe Ratio": {
+        "chinese": "夏普比率",
+        "definition": "风险调整后的收益率指标",
+        "example": "Sharpe Ratio = (收益率 - 无风险利率) / 标准差"
+      },
+      "Backtesting": {
+        "chinese": "回测",
+        "definition": "用历史数据测试交易策略",
+        "example": "回测显示该策略在过去5年年化收益20%"
+      },
+      "Overfitting": {
+        "chinese": "过拟合",
+        "definition": "模型过度拟合历史数据,未来表现差",
+        "example": "模型在训练集上完美,但实盘亏损是过拟合"
+      },
+      "Mean Reversion": {
+        "chinese": "均值回归",
+        "definition": "价格偏离均值后会回归的现象",
+        "example": "股价跌破20日均线后往往会反弹"
+      },
+      "Momentum": {
+        "chinese": "动量",
+        "definition": "价格趋势延续的现象",
+        "example": "涨的股票继续涨,跌的股票继续跌"
+      },
+      "Monte Carlo": {
+        "full_form": "Monte Carlo Simulation",
+        "chinese": "蒙特卡洛模拟",
+        "definition": "通过大量随机模拟评估结果概率",
+        "example": "运行10000次模拟评估投资组合风险"
+      },
+      "Black-Scholes": {
+        "chinese": "布莱克-斯科尔斯模型",
+        "definition": "期权定价的经典模型",
+        "example": "使用BS模型计算欧式看涨期权的理论价格"
+      }
+    }
+  },
+
+  "Consulting": {
+    "sector_name": "Management Consulting",
+    "chinese_name": "管理咨询",
+    
+    "roles": {
+      "Analyst": "分析师 - 0-2年,数据分析和研究",
+      "Consultant": "咨询顾问 - 2-4年,独立完成模块",
+      "Manager": "经理 - 4-6年,项目管理",
+      "Principal": "合伙人 - 6-10年,项目总负责",
+      "Partner": "合伙人 - 10年+,业务开发"
+    },
+
+    "terms": {
+      "Porter's Five Forces": {
+        "chinese": "波特五力模型",
+        "definition": "分析行业竞争的五个维度",
+        "example": "分析供应商议价能力、买家议价能力、竞争者、替代品、新进入者"
+      },
+      "BCG Matrix": {
+        "full_form": "Boston Consulting Group Matrix",
+        "chinese": "波士顿矩阵",
+        "definition": "根据市场增长和份额分类业务",
+        "example": "明星业务、现金牛、问题业务、瘦狗业务"
+      },
+      "SWOT": {
+        "full_form": "Strengths, Weaknesses, Opportunities, Threats",
+        "chinese": "优势劣势机会威胁分析",
+        "definition": "企业战略分析框架",
+        "example": "分析公司内部优劣势和外部机会威胁"
+      },
+      "Value Chain": {
+        "chinese": "价值链",
+        "definition": "企业创造价值的全部活动",
+        "example": "研发→生产→营销→销售→售后"
+      },
+      "Hypothesis-Driven": {
+        "chinese": "假设驱动",
+        "definition": "先提出假设再验证的工作方式",
+        "example": "假设:降价10%可提升销量30%,然后验证"
+      },
+      "80/20 Rule": {
+        "full_form": "Pareto Principle",
+        "chinese": "帕累托法则",
+        "definition": "80%的结果来自20%的原因",
+        "example": "80%的利润来自20%的客户"
+      },
+      "Pyramid Principle": {
+        "chinese": "金字塔原理",
+        "definition": "结论先行的沟通结构",
+        "example": "先说结论,再说3个支持论据"
+      },
+      "Deck": {
+        "chinese": "演示文稿",
+        "definition": "Presentation/PPT",
+        "example": "为客户准备了50页的strategy deck"
+      }
+    }
+  },
+
+  "PE": {
+    "sector_name": "Private Equity",
+    "chinese_name": "私募股权",
+    
+    "roles": {
+      "Analyst": "分析师 - 0-3年,建模和研究",
+      "Associate": "Associate - 3-6年,尽职调查",
+      "Senior Associate": "Senior Associate - 6-8年,领导交易",
+      "VP": "Vice President - 8-10年,deal sourcing",
+      "Principal": "Principal - 10-13年,投资决策",
+      "Partner": "合伙人 - 13年+,募资和战略"
+    },
+
+    "terms": {
+      "LBO": {
+        "full_form": "Leveraged Buyout",
+        "chinese": "杠杆收购",
+        "definition": "使用大量债务收购公司",
+        "example": "以30%股权+70%债务收购目标公司"
+      },
+      "IRR": {
+        "full_form": "Internal Rate of Return",
+        "chinese": "内部收益率",
+        "definition": "投资的年化收益率",
+        "example": "5年后以3倍退出,IRR约25%"
+      },
+      "MOIC": {
+        "full_form": "Multiple on Invested Capital",
+        "chinese": "投资回报倍数",
+        "definition": "回收金额/投资金额",
+        "example": "投资$100M,退出收回$300M,MOIC=3.0x"
+      },
+      "DPI": {
+        "full_form": "Distributions to Paid-In",
+        "chinese": "已分配/已缴资本",
+        "definition": "已返还给LP的资金/LP实缴资金",
+        "example": "LP出资$100M,收到分配$80M,DPI=0.8x"
+      },
+      "TVPI": {
+        "full_form": "Total Value to Paid-In",
+        "chinese": "总价值/已缴资本",
+        "definition": "(已分配+持仓市值)/LP实缴资金",
+        "example": "分配$80M+持仓$50M,TVPI=1.3x"
+      },
+      "Carried Interest": {
+        "chinese": "超额收益分成",
+        "definition": "GP从利润中抽成(通常20%)",
+        "example": "基金赚$100M,GP拿$20M carry"
+      },
+      "Management Fee": {
+        "chinese": "管理费",
+        "definition": "GP每年收取的固定费用(通常2%)",
+        "example": "$1B基金每年收取$20M管理费"
+      },
+      "Hurdle Rate": {
+        "chinese": "门槛收益率",
+        "definition": "GP开始分carry前LP必须达到的收益率",
+        "example": "8% hurdle rate,意味着LP先赚8%"
+      },
+      "Dry Powder": {
+        "chinese": "未投资资金",
+        "definition": "已募集但未投资的承诺资本",
+        "example": "基金有$500M dry powder寻找投资机会"
+      },
+      "Add-on": {
+        "full_form": "Add-on Acquisition",
+        "chinese": "并购整合",
+        "definition": "为portfolio公司收购小公司",
+        "example": "为旗下软件公司收购3家小公司整合"
+      },
+      "GP": {
+        "full_form": "General Partner",
+        "chinese": "普通合伙人",
+        "definition": "基金管理人",
+        "example": "GP负责募资、投资、退出"
+      },
+      "LP": {
+        "full_form": "Limited Partner",
+        "chinese": "有限合伙人",
+        "definition": "基金出资人",
+        "example": "养老金、大学捐赠基金是典型LP"
+      }
+    }
+  },
+
+  "VC": {
+    "sector_name": "Venture Capital",
+    "chinese_name": "风险投资",
+    
+    "roles": {
+      "Analyst": "分析师 - 0-3年,deal sourcing和研究",
+      "Associate": "Associate - 3-5年,评估deals",
+      "Senior Associate": "Senior Associate - 5-7年,领导投资",
+      "Principal": "Principal - 7-10年,投资决策",
+      "Partner": "合伙人 - 10年+,募资和投委会"
+    },
+
+    "terms": {
+      "Term Sheet": {
+        "chinese": "投资条款清单",
+        "definition": "总结投资关键条款的文件",
+        "example": "term sheet规定估值、投资金额、董事会席位"
+      },
+      "Pre-money Valuation": {
+        "chinese": "投前估值",
+        "definition": "投资前公司的估值",
+        "example": "Pre-money $9M,投资$1M,投后$10M"
+      },
+      "Post-money Valuation": {
+        "chinese": "投后估值",
+        "definition": "投资后公司的估值",
+        "example": "Post-money = Pre-money + 投资额"
+      },
+      "Cap Table": {
+        "full_form": "Capitalization Table",
+        "chinese": "股权结构表",
+        "definition": "记录所有股东持股的表格",
+        "example": "创始人60%,员工10%,VC 30%"
+      },
+      "Liquidation Preference": {
+        "chinese": "清算优先权",
+        "definition": "公司清算时的优先分配权",
+        "example": "1x liquidation preference,先拿回投资额"
+      },
+      "Anti-dilution": {
+        "chinese": "反稀释条款",
+        "definition": "保护早期投资者免受后续降价融资影响",
+        "example": "Full-ratchet vs. Weighted-average"
+      },
+      "Vesting": {
+        "chinese": "股权成熟期",
+        "definition": "股权逐步归属的时间表",
+        "example": "4年vesting,1年cliff"
+      },
+      "Unicorn": {
+        "chinese": "独角兽",
+        "definition": "估值超过$1B的创业公司",
+        "example": "Stripe, SpaceX都是独角兽"
+      },
+      "Product-Market Fit": {
+        "chinese": "产品市场契合度",
+        "definition": "产品满足市场真实需求的程度",
+        "example": "高retention和organic growth是PMF信号"
+      },
+      "Burn Rate": {
+        "chinese": "烧钱速度",
+        "definition": "公司每月亏损/花费的速度",
+        "example": "Monthly burn rate $500K"
+      },
+      "Runway": {
+        "chinese": "资金跑道",
+        "definition": "现有资金能维持运营的时间",
+        "example": "有$6M现金,burn $500K/月,runway=12个月"
+      },
+      "TAM": {
+        "full_form": "Total Addressable Market",
+        "chinese": "总目标市场",
+        "definition": "产品的最大潜在市场规模",
+        "example": "美国云存储TAM为$50B"
+      },
+      "Series A/B/C": {
+        "chinese": "A/B/C轮融资",
+        "definition": "不同阶段的融资轮次",
+        "example": "Seed→Series A→Series B→Series C→IPO"
+      }
+    }
+  },
+
+  "HF": {
+    "sector_name": "Hedge Fund",
+    "chinese_name": "对冲基金",
+    
+    "roles": {
+      "Research Analyst": "研究分析师 - 股票研究",
+      "Senior Analyst": "高级分析师 - 独立推荐ideas",
+      "Portfolio Manager": "投资经理 - 管理portfolio",
+      "Partner": "合伙人 - 利润分成"
+    },
+
+    "terms": {
+      "Long/Short": {
+        "chinese": "多空策略",
+        "definition": "同时做多和做空股票",
+        "example": "Long看好的科技股,Short看空的零售股"
+      },
+      "Market Neutral": {
+        "chinese": "市场中性",
+        "definition": "多空头寸相当,对冲市场风险",
+        "example": "Long $100M, Short $100M, Net Exposure=0"
+      },
+      "Event-Driven": {
+        "chinese": "事件驱动",
+        "definition": "基于公司事件(并购、重组)的策略",
+        "example": "买入被收购标的,卖空收购方股票(merger arb)"
+      },
+      "Global Macro": {
+        "chinese": "全球宏观",
+        "definition": "基于宏观经济趋势的策略",
+        "example": "看空欧元,做多黄金,看涨石油"
+      },
+      "Statistical Arbitrage": {
+        "chinese": "统计套利",
+        "definition": "利用统计关系进行套利",
+        "example": "配对交易:Long A股票,Short相关的B股票"
+      },
+      "Prime Broker": {
+        "chinese": "主经纪商",
+        "definition": "为对冲基金提供服务的投资银行",
+        "example": "提供融资、清算、风险管理服务"
+      },
+      "2/20": {
+        "chinese": "2/20费用结构",
+        "definition": "2%管理费 + 20%业绩提成",
+        "example": "$1B基金收取$20M管理费+20%利润分成"
+      },
+      "High Water Mark": {
+        "chinese": "高水位线",
+        "definition": "只对超过历史最高净值的部分收取业绩费",
+        "example": "基金从$100跌到$80再涨到$110,只对$10收费"
+      },
+      "AUM": {
+        "full_form": "Assets Under Management",
+        "chinese": "管理资产规模",
+        "definition": "基金管理的总资产",
+        "example": "Bridgewater AUM超过$100B"
+      },
+      "Lock-up Period": {
+        "chinese": "锁定期",
+        "definition": "投资者不能赎回的期限",
+        "example": "1年lock-up,之后每季度可赎回"
+      }
+    }
+  },
+
+  "cross_sector_terms": {
+    "title": "跨板块通用术语",
+    
+    "terms": {
+      "Due Diligence": {
+        "chinese": "尽职调查",
+        "definition": "投资前对标的全面审查",
+        "example": "财务DD、法律DD、商业DD"
+      },
+      "Valuation": {
+        "chinese": "估值",
+        "definition": "评估公司或资产的价值",
+        "example": "DCF估值、市场倍数估值"
+      },
+      "Exit": {
+        "chinese": "退出",
+        "definition": "投资人卖出持股实现收益",
+        "example": "通过IPO、M&A或二级市场退出"
+      },
+      "Pipeline": {
+        "chinese": "项目管道",
+        "definition": "正在跟进的潜在交易",
+        "example": "我们有10个deals在pipeline"
+      },
+      "Waterfall": {
+        "chinese": "分配瀑布",
+        "definition": "规定收益分配顺序的机制",
+        "example": "先返还本金,再分配收益"
+      },
+      "Accretive/Dilutive": {
+        "chinese": "增值/稀释",
+        "definition": "对EPS的影响",
+        "example": "这笔收购对EPS是accretive的"
+      },
+      "Synergies": {
+        "chinese": "协同效应",
+        "definition": "合并后产生的额外价值",
+        "example": "成本协同$50M,收入协同$30M"
+      },
+      "Covenant": {
+        "chinese": "契约条款",
+        "definition": "贷款协议中的限制性条款",
+        "example": "Debt/EBITDA不能超过3x"
+      }
+    }
+  }
+}

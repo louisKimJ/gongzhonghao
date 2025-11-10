@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(md \"c:\\Users\\cyann\\AI写作系统\\SOP文档\\00-元SOP\" 2)",
+      "Bash(nul)",
+      "Bash(dir /b \"c:\\Users\\cyann\\AI写作系统\")",
+      "Bash(dir:*)",
+      "Bash(move:*)",
+      "Bash(mv:*)",
+      "Bash(del nul)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

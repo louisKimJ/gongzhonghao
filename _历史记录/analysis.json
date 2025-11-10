@@ -1,0 +1,1922 @@
+{
+  "meta": {
+    "analyzed_date": "2025-11-03",
+    "total_articles": 18,
+    "main_articles": 10,
+    "sub_articles": 8,
+    "analyzer": "Claude-Sonnet-4-5"
+  },
+  "articles": [
+    {
+      "id": "sub_001",
+      "type": "次条-咨询Offer",
+      "title": "捷报｜SageArk 学员成功斩获麦肯锡2025商业分析师全职 Offer！",
+      "title_formula": "捷报｜{{机构名}} 学员 + 动词 + {{公司名}}{{职位}}{{类型}} Offer",
+      "intro": "G同学在神仙打架的麦肯锡BA招聘中成功突围，通过SageArk导师的系统性案例训练与思维重塑，建立"麦肯锡式"思考方式，最终斩获2025商业分析师全职Offer。",
+      "tldr": "G同学通过SageArk系统训练（深度理解标准、案例训练、行为面试打磨、高强度mock），成功拿下麦肯锡BA全职offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk助你进入顶尖咨询管理公司"
+        ],
+        "h3": [
+          "公司简介",
+          "辉煌成就",
+          "核心业务",
+          "文化风格",
+          "Technical Training",
+          "综合竞争力培养",
+          "Behavioral面试培训",
+          "长期引导与系统性成长"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "深度理解麦肯锡标准",
+          "condition": "了解BA核心能力要求",
+          "tools": "导师剖析",
+          "standard": "结构化思维、问题解决能力、领导力潜质、沟通协作、企业家精神"
+        },
+        {
+          "step": "系统性案例训练与思维重塑",
+          "condition": "掌握框架+实战练习",
+          "tools": "框架学习、大量case练习",
+          "standard": "假设驱动、以终为始、结构化拆解"
+        },
+        {
+          "step": "行为面试故事精准打磨",
+          "condition": "深入挖掘过往经历",
+          "tools": "导师指导+故事打磨",
+          "standard": "细节真实、逻辑清晰、契合价值观"
+        },
+        {
+          "step": "高强度模拟面试与反馈提升",
+          "condition": "还原真实场景",
+          "tools": "1对1 mock + MBB背景导师",
+          "standard": "逻辑、表达、临场反应持续改进"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "截图",
+          "content": "Offer letter展示（已打码）",
+          "location": "文章开头",
+          "source": "学员提供"
+        },
+        {
+          "type": "学员背景",
+          "content": "优秀学术背景（具体未披露）",
+          "location": "正文",
+          "source": "学员信息"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "加入SageArk",
+          "time": "未提及"
+        },
+        {
+          "event": "系统培训",
+          "time": "未提及具体周期"
+        },
+        {
+          "event": "麦肯锡面试",
+          "time": "2025年"
+        },
+        {
+          "event": "获得Offer",
+          "time": "2025-09-16前"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "需要优秀学术背景、需投入大量时间准备、竞争激烈",
+        "适用人群": "有一定学术基础、渴望进入MBB的求职者",
+        "不适用": "完全零基础、时间紧迫者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["无Offer就退款", "联系导师", "系统培训"],
+        "action": "添加企微/联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 4.5,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.5,
+        "total": 20.5
+      },
+      "improvements": [
+        "补充学员具体背景数据（GPA、学校tier）增强可信度",
+        "添加具体时间线（备考周期、面试轮次）提升可执行性",
+        "精简雇主介绍部分，聚焦申请经验",
+        "增加学员第一人称quote增强真实感",
+        "优化CTA位置，在经验分享后立即引导"
+      ]
+    },
+    {
+      "id": "sub_002",
+      "type": "次条-咨询Offer",
+      "title": "捷报｜SageArk又一枚麦肯锡2025全职offer，如约而至！",
+      "title_formula": "捷报｜{{机构名}} + 又一枚/再添 + {{公司名}} + {{年份}}{{职位类型}}",
+      "intro": "顶级商科院校B同学，通过SageArk一年系统培养计划，从课堂理论转化为实战咨询思维，成功突破MBB招聘关卡，收获麦肯锡Consultant录用通知。",
+      "tldr": "Top 15美国大学经济学专业B同学，经过SageArk一年系统培养（建立咨询思维体系+项目管理+沟通表达训练），成功拿下麦肯锡全职offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "学员背景",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk如何帮你进入顶尖咨询公司"
+        ],
+        "h3": [
+          "公司简介",
+          "辉煌成就",
+          "核心业务",
+          "文化风格",
+          "四大培训模块"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "建立完整的咨询思维体系",
+          "condition": "从理论到实战转化",
+          "tools": "大量真实商业案例分析讨论",
+          "standard": "MBB工作方法论+解决实际问题能力"
+        },
+        {
+          "step": "项目管理和团队协作经验积累",
+          "condition": "梳理并提炼过往领导经历",
+          "tools": "日常训练融入团队协作元素",
+          "standard": "成熟管理思维+专业咨询素养"
+        },
+        {
+          "step": "沟通表达能力提升",
+          "condition": "持续模拟训练",
+          "tools": "资深咨询导师模拟",
+          "standard": "复杂商业分析→清晰解决方案"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学员背景",
+          "content": "Top 15 US University, Econ Major",
+          "location": "文章中部",
+          "source": "学员信息"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "加入SageArk",
+          "time": "培养周期一年"
+        },
+        {
+          "event": "麦肯锡面试",
+          "time": "2025年"
+        },
+        {
+          "event": "获得Offer",
+          "time": "2025-09-12前"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "需优质教育背景、需一年系统培养周期、竞争激烈",
+        "适用人群": "Top商学院学生、有时间进行长期准备",
+        "不适用": "短期冲刺、非商科基础薄弱者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["无Offer就退款", "系统培养", "长期引导"],
+        "action": "点击添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 4.0,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.0,
+        "total": 19.5
+      },
+      "improvements": [
+        "补充具体GPA、课外活动等硬背景增强说服力",
+        "添加"一年培养计划"的具体阶段里程碑",
+        "增加学员原话quote提升真实感",
+        "缩短雇主介绍（与前文重复），增加差异化内容",
+        "优化标题更具体（如"Top 15商学院学员"突出画像）"
+      ]
+    },
+    {
+      "id": "sub_003",
+      "type": "次条-咨询Offer",
+      "title": "捷报｜恭喜SageArk学员!参与Bain ADvantage项目后顺利收获全职Offer！",
+      "title_formula": "捷报｜恭喜{{机构名}}学员 + 特殊项目名 + 转正/收获 + Offer",
+      "intro": "S同学通过Bain ADvantage项目，在SageArk导师帮助下完成案例训练与行为面试打磨，展现结构化思维与热情好奇心，最终从项目成功转正获得full-time Consultant Offer。",
+      "tldr": "S同学通过SageArk系统培训（理解Bain标准、案例训练思维重塑、行为面试打磨、MBB背景导师mock），在ADvantage项目中表现出色，成功转正全职。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "项目特色",
+          "SageArk助你进入顶尖咨询管理公司"
+        ],
+        "h3": [
+          "公司简介",
+          "特色成就",
+          "项目核心目标",
+          "谁适合申请",
+          "项目主要内容",
+          "四大培训模块"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "深度理解Bain标准",
+          "condition": "剖析核心能力要求",
+          "tools": "导师指导",
+          "standard": "结构化思维、问题解决、领导力、沟通协作、企业家精神"
+        },
+        {
+          "step": "系统性案例训练与思维重塑",
+          "condition": "框架学习+实战练习",
+          "tools": "Case方法论教学",
+          "standard": "假设驱动、以终为始、结构化拆解"
+        },
+        {
+          "step": "行为面试故事精准打磨",
+          "condition": "挖掘过往经历",
+          "tools": "导师指导+故事筛选",
+          "standard": "细节真实、逻辑清晰、契合Bain价值观"
+        },
+        {
+          "step": "高强度模拟面试与反馈提升",
+          "condition": "MBB背景导师1对1",
+          "tools": "模拟+复盘",
+          "standard": "逻辑、表达、临场反应改进"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        },
+        {
+          "type": "项目信息",
+          "content": "Bain ADvantage项目介绍（官方信息）",
+          "location": "中部",
+          "source": "Bain官网"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "SageArk培训",
+          "time": "未提及具体周期"
+        },
+        {
+          "event": "参与ADvantage项目",
+          "time": "未提及"
+        },
+        {
+          "event": "转正Offer",
+          "time": "2025-09-12前"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "需先进入ADvantage项目、转正竞争激烈、需优秀学术表现",
+        "适用人群": "已获得或有机会参与Bain ADvantage项目的学生",
+        "不适用": "无项目机会、学术基础薄弱者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["无Offer就退款", "系统培训", "MBB背景导师"],
+        "action": "添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 4.0,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.0,
+        "total": 19.5
+      },
+      "improvements": [
+        "补充S同学具体背景（学校、专业、GPA）",
+        "添加ADvantage项目申请时间线与转正率数据",
+        "增加学员第一人称感受quote",
+        "精简雇主介绍重复内容，聚焦项目特色",
+        "优化结构：经验分享放在项目介绍之后更顺畅"
+      ]
+    },
+    {
+      "id": "sub_004",
+      "type": "次条-投行Offer",
+      "title": "捷报｜进高盛真的不难！做好这些，你也能轻松拿下高盛IBD全职Offer！",
+      "title_formula": "捷报｜进{{公司名}}真的不难 + 鼓励句 + 你也能{{动作}}",
+      "intro": "K同学就读Top 20理工院校CS专业，从零金融背景跨专业转投行，通过SageArk系统辅导（财务建模、实习经历、求职策略、模拟面试），成功拿下Goldman Sachs IBD全职offer。",
+      "tldr": "理工科K同学零金融基础跨专业，经SageArk系统化辅导（专业能力提升+实战经验+求职策略+软实力），最终拿下高盛IBD全职offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "公司介绍",
+          "SageArk助你拿下顶尖投行岗位"
+        ],
+        "h3": [
+          "高盛业务部门",
+          "综合竞争力培养",
+          "Technical Training"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "专业能力提升",
+          "condition": "零金融基础→掌握核心技能",
+          "tools": "从财务报表分析、估值方法讲起",
+          "standard": "独立完成DCF、并购建模、LBO"
+        },
+        {
+          "step": "实战经验积累",
+          "condition": "补足金融履历空白",
+          "tools": "进入中型投行实习",
+          "standard": "参与Pitch Book撰写、行业研究"
+        },
+        {
+          "step": "求职策略与软实力塑造",
+          "condition": "理工背景转化为投行优势",
+          "tools": "密集模拟面试+故事线梳理",
+          "standard": "科技数据背景→严谨性逻辑性快速学习能力"
+        },
+        {
+          "step": "高盛面试冲刺",
+          "condition": "技术面+行为面",
+          "tools": "复杂并购案例+跨学科背景讲述",
+          "standard": "建模功底+行业趋势见解+适应突破能力"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学员背景",
+          "content": "美国Top 20理工科院校，主修CS辅修统计",
+          "location": "文章开头",
+          "source": "学员信息"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        },
+        {
+          "type": "转化路径",
+          "content": "理工科→中型投行实习→高盛IBD全职",
+          "location": "正文",
+          "source": "案例描述"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "加入SageArk（跨专业探索阶段）",
+          "time": "未提及"
+        },
+        {
+          "event": "系统培训（财务建模等）",
+          "time": "未提及"
+        },
+        {
+          "event": "中型投行实习",
+          "time": "未提及"
+        },
+        {
+          "event": "高盛面试",
+          "time": "2025年"
+        },
+        {
+          "event": "获得IBD全职offer",
+          "time": "2025-09-19前"
+        }
+      },
+      "risks_boundaries": {
+        "risks": "跨专业转投行难度大、需补充大量金融知识、需实习经历背书",
+        "适用人群": "理工科背景、有逻辑思维和数据能力、愿意投入时间转型",
+        "不适用": "完全零逻辑基础、不愿补金融知识、时间紧迫者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["系统辅导", "综合竞争力", "Technical Training"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.5,
+        "executable": 4.0,
+        "readability": 4.0,
+        "title_ctr_potential": 4.5,
+        "total": 21.5
+      },
+      "improvements": [
+        "补充具体培训周期（多长时间完成转型）",
+        "添加实习如何获得的具体路径（导师推荐？自己申请？）",
+        "增加K同学第一人称转型心路历程",
+        "标题可优化（"真的不难"可能降低可信度，改为"理工科也能进高盛IBD"）",
+        "补充高盛IBD具体薪资数据增强吸引力"
+      ]
+    },
+    {
+      "id": "sub_005",
+      "type": "次条-量化Offer",
+      "title": "捷报｜量化知识基础弱，还能上岸Point 72这家顶尖量化？",
+      "title_formula": "捷报｜{{痛点/劣势}} + 还能 + 上岸{{公司名}}？",
+      "intro": "N同学通过SageArk系统化量化研究学习（数理基础→策略建模→数据处理→信号提取），导师反复打磨面试逻辑与技术展示，最终成功拿下Point72 Hong Kong Quantitative Researcher全职Offer。",
+      "tldr": "N同学从量化基础入手，经SageArk定制学习体系（数理统计→策略回测→真实数据分析+模拟面试打磨），成功拿下Point72香港QR全职offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk带你稳进顶尖量化"
+        ],
+        "h3": [
+          "公司简介",
+          "薪酬体系",
+          "综合竞争力培养",
+          "Technical & Quant Training",
+          "Behavioral面试培训"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "数理基础与统计建模能力夯实",
+          "condition": "从基础知识入手",
+          "tools": "导师团队系统教学",
+          "standard": "扎实数理功底+统计建模"
+        },
+        {
+          "step": "策略开发与回测系统搭建",
+          "condition": "中期突破口",
+          "tools": "策略框架+回测平台",
+          "standard": "独立策略开发+系统回测"
+        },
+        {
+          "step": "真实交易数据分析与信号生成优化",
+          "condition": "后期能力闭环",
+          "tools": "真实数据+信号优化",
+          "standard": "实战数据分析+信号提取"
+        },
+        {
+          "step": "模拟面试打磨",
+          "condition": "高强度问答训练",
+          "tools": "导师反复打磨展示方式",
+          "standard": "清晰阐述研究成果+逻辑+技术亮点"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "公司信息",
+          "content": "Point72管理资产超320亿美元，Steven A. Cohen创立",
+          "location": "雇主介绍",
+          "source": "公开资料"
+        },
+        {
+          "type": "薪资数据",
+          "content": "QR应届生HKD 1.2M-1.6M（约15-20万美元）+ 签约奖金+绩效奖金+LTIP",
+          "location": "雇主介绍",
+          "source": "行业数据"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "加入SageArk培训",
+          "time": "未提及具体周期"
+        },
+        {
+          "event": "系统学习（前中后三阶段）",
+          "time": "未提及"
+        },
+        {
+          "event": "Point72面试（笔试+技术面+终面）",
+          "time": "2025年"
+        },
+        {
+          "event": "获得香港QR Offer",
+          "time": "2025-10-24前"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "量化竞争极其激烈、需强数理基础、面试难度高",
+        "适用人群": "有一定数理基础（可以不强）、愿意系统学习、目标量化研究",
+        "不适用": "完全零数学基础、不喜欢编程、短期冲刺者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["Quant Training", "系统培训", "导师题库"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.5,
+        "executable": 4.0,
+        "readability": 4.0,
+        "title_ctr_potential": 4.5,
+        "total": 21.5
+      },
+      "improvements": [
+        "补充N同学具体背景（学校、专业、初始量化知识水平）",
+        "添加三阶段学习的具体时间分配与里程碑",
+        "增加Point72面试具体考察内容案例",
+        "补充学员第一人称学习感受与难点攻克",
+        "优化标题（"基础弱"改为"零基础/转专业"更精准）"
+      ]
+    },
+    {
+      "id": "sub_006",
+      "type": "次条-量化Offer",
+      "title": "捷报｜直通顶尖量化！SageArk学员喜提Quantitative Trader Intern Offer！",
+      "title_formula": "捷报｜直通{{类型/行业}}！{{机构名}}学员喜提{{职位}}Offer",
+      "intro": "N同学编程能力强但金融市场知识和交易经验不足，SageArk导师定制培训方案（市场微观结构+做市策略+概率心算+压力训练），成功拿下Optiver Quantitative Trader Intern Offer。",
+      "tldr": "CS背景N同学通过SageArk定制培训（市场结构理解+做市策略实践+概率心算强化+模拟压力训练），弥补金融短板，拿下Optiver QT实习offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk带你稳进顶尖量化"
+        ],
+        "h3": [
+          "公司简介",
+          "综合竞争力培养",
+          "Technical & Quant Training",
+          "Behavioral面试培训"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "理解市场微观结构与做市机制",
+          "condition": "补足金融知识短板",
+          "tools": "导师讲解+模拟交易平台",
+          "standard": "深入理解做市商角色+交易机制"
+        },
+        {
+          "step": "实践各类做市策略，培养市场直觉",
+          "condition": "从理论到实战",
+          "tools": "模拟交易平台",
+          "standard": "具备市场sense+策略判断力"
+        },
+        {
+          "step": "强化概率论和心算能力训练",
+          "condition": "Optiver核心考察点",
+          "tools": "专项训练",
+          "standard": "快速概率计算+心算"
+        },
+        {
+          "step": "结合概率计算和快速决策的模拟训练",
+          "condition": "压力下表现",
+          "tools": "高强度mock+详细反馈",
+          "standard": "压力下保持清晰逻辑+快速决策"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学员背景",
+          "content": "编程能力强，但金融市场知识和交易经验不足",
+          "location": "文章开头",
+          "source": "学员信息"
+        },
+        {
+          "type": "公司信息",
+          "content": "Optiver成立1986年，1900+员工，专注做市和自营交易",
+          "location": "雇主介绍",
+          "source": "公开资料"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "加入SageArk（评估短板）",
+          "time": "未提及"
+        },
+        {
+          "event": "定制培训（市场+策略+概率+模拟）",
+          "time": "未提及"
+        },
+        {
+          "event": "Optiver面试（技术+行为）",
+          "time": "2025年"
+        },
+        {
+          "event": "获得QT Intern Offer",
+          "time": "2025-10-24前"
+        }
+      },
+      "risks_boundaries": {
+        "risks": "Optiver面试难度极高、需快速心算能力、压力大",
+        "适用人群": "CS/数学背景、编程能力强、愿意补金融知识",
+        "不适用": "逻辑思维弱、不喜欢高压环境、金融基础太薄弱"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["Quant Training", "定制培训", "模拟训练"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.0,
+        "executable": 4.0,
+        "readability": 4.0,
+        "title_ctr_potential": 4.0,
+        "total": 20.5
+      },
+      "improvements": [
+        "补充N同学具体学校、专业、初始金融知识水平",
+        "添加Optiver面试具体题目类型示例",
+        "增加培训周期与阶段性进步数据",
+        "补充学员第一人称感受（如何克服心算压力）",
+        "添加Optiver QT实习转正率数据增强吸引力"
+      ]
+    },
+    {
+      "id": "sub_007",
+      "type": "次条-量化Offer",
+      "title": "捷报｜直通顶尖量化！SageArk学员喜提年薪300w的DRW Quant Trading 全职 Offer！",
+      "title_formula": "捷报｜直通{{类型}}！{{机构名}}学员喜提年薪{{数字}}的{{公司名}}{{职位}}Offer",
+      "intro": "Top 5大学M同学，研究型背景（科研+CS实习）转Trading，SageArk帮助其将研究经历转化为交易语言，并通过高强度逻辑博弈训练，最终拿下DRW 2026全职Quantitative Trading Analyst Offer。",
+      "tldr": "Top 5学术背景M同学，通过SageArk将研究成果转化为交易决策能力+DRW特色逻辑博弈训练+思维速度提升，成功拿下年薪300w的DRW QT全职offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk助你拿下顶尖量化岗位"
+        ],
+        "h3": [
+          "主要业务",
+          "氛围特征",
+          "薪资水平",
+          "综合竞争力培养",
+          "Technical & Quant Training",
+          "Behavioral面试培训"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "研究经历转化为交易语言",
+          "condition": "学术背景→Trading思维",
+          "tools": "导师解构项目",
+          "standard": "数据驱动决策+风险收益评估+稳定性控制"
+        },
+        {
+          "step": "DRW逻辑与博弈类面试训练",
+          "condition": "即时反应+思维透明度",
+          "tools": "多轮高强度mock（脑筋急转弯、概率题、市场模拟）",
+          "standard": "思维速度+清晰表达+假设边界+避免局部最优"
+        },
+        {
+          "step": "从深入研究到即时决策的思维转变",
+          "condition": "Trading节奏感",
+          "tools": "反复练习+复盘",
+          "standard": "快速搭建框架+明确假设+逻辑验证"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学员背景",
+          "content": "Top 5大学，两段科研+一段CS实习，编程扎实、数理深厚",
+          "location": "文章开头",
+          "source": "学员信息"
+        },
+        {
+          "type": "公司信息",
+          "content": "DRW成立1992年，总部芝加哥，年交易量数千亿美元",
+          "location": "雇主介绍",
+          "source": "公开资料"
+        },
+        {
+          "type": "薪资数据",
+          "content": "员工平均年薪20万美元（不含奖金），优秀交易员30万美元+",
+          "location": "雇主介绍",
+          "source": "网站统计"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        }
+      },
+      "timeline": [
+        {
+          "event": "加入SageArk（研究生转Trader瓶颈期）",
+          "time": "未提及"
+        },
+        {
+          "event": "研究经历重新包装+思维训练",
+          "time": "未提及"
+        },
+        {
+          "event": "DRW面试（逻辑博弈类）",
+          "time": "2026校招季"
+        },
+        {
+          "event": "获得2026全职QTA Offer",
+          "time": "2025-10-28前"
+        }
+      },
+      "risks_boundaries": {
+        "risks": "DRW面试难度极高、需顶尖学术背景、需强逻辑与快速反应",
+        "适用人群": "Top学校、研究/学术背景、数理编程扎实、目标Quant Trading",
+        "不适用": "学术背景一般、逻辑思维不强、不喜欢博弈类问题"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["Quant Training", "高强度mock", "思维训练"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 5.0,
+        "credibility": 4.5,
+        "executable": 4.0,
+        "readability": 4.5,
+        "title_ctr_potential": 5.0,
+        "total": 23.0
+      },
+      "improvements": [
+        "补充M同学具体学校名称、专业、GPA",
+        "添加"研究经历重新包装"的具体before/after案例",
+        "增加DRW面试典型逻辑题示例",
+        "补充M同学第一人称思维转变心路历程",
+        "年薪300w需注明币种（人民币？美元？）避免误导"
+      ]
+    },
+    {
+      "id": "sub_008",
+      "type": "次条-咨询Offer",
+      "title": "捷报｜直通顶尖咨询！SageArk MBA学员斩获Bain贝恩咨询全职offer",
+      "title_formula": "捷报｜直通{{类型}}！{{机构名}} {{学员类型}}学员斩获{{公司名}}{{职位}}",
+      "intro": "MBA学员D在结构化思维和案例分析略显生涩、行业深度不足的情况下，通过SageArk系统提升方案（案例分析基础训练、行业洞察力培养、表达能力提升、技术工具运用），成功拿下Bain Consultant录用。",
+      "tldr": "MBA学员D通过SageArk系统方案（案例分析框架训练+行业洞察力培养+表达能力提升+技术工具实战），成功拿下Bain全职Consultant offer。",
+      "outline": {
+        "h2": [
+          "学员Offer展示",
+          "申请经验分享",
+          "雇主介绍",
+          "SageArk带你稳进顶尖咨询管理公司"
+        ],
+        "h3": [
+          "公司简介",
+          "特色成就",
+          "选拔标准",
+          "四大培训模块"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "案例分析基础训练，建立完整分析框架",
+          "condition": "从生涩→系统",
+          "tools": "导师指导+框架学习",
+          "standard": "复杂问题分解为可管理单元"
+        },
+        {
+          "step": "行业洞察力培养",
+          "condition": "深入各垂直领域",
+          "tools": "典型案例研究+发展趋势分析",
+          "standard": "全面知识体系+行业洞察"
+        },
+        {
+          "step": "表达能力培养",
+          "condition": "从不流畅→清晰专业有说服力",
+          "tools": "反复模拟训练",
+          "standard": "清晰、专业、富有说服力的咨询风格"
+        },
+        {
+          "step": "技术工具运用",
+          "condition": "实战项目方式",
+          "tools": "数据分析方法+实战项目",
+          "standard": "高质量数据分析能力"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学员背景",
+          "content": "顶尖商学院MBA，优秀履历",
+          "location": "文章开头",
+          "source": "学员信息"
+        },
+        {
+          "type": "公司信息",
+          "content": "Bain CEO Manny Maceda在Glassdoor支持率96%，蝉联最佳工作场所咨询公司首位",
+          "location": "雇主介绍",
+          "source": "Glassdoor数据"
+        },
+        {
+          "type": "选拔标准",
+          "content": "Bain官网四大核心素质：解决问题、领导力、结果导向、工作热情",
+          "location": "雇主介绍",
+          "source": "Bain官网"
+        },
+        {
+          "type": "截图",
+          "content": "Offer letter展示",
+          "location": "文章开头",
+          "source": "学员提供"
+        }
+      },
+      "timeline": [
+        {
+          "event": "加入SageArk（MBA期间）",
+          "time": "未提及"
+        },
+        {
+          "event": "系统提升方案（四大模块）",
+          "time": "未提及周期"
+        },
+        {
+          "event": "Bain面试",
+          "time": "2025年"
+        },
+        {
+          "event": "获得Consultant Offer",
+          "time": "2025-09-14前"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "MBA咨询求职竞争激烈、需顶尖商学院背景、需系统培训周期",
+        "适用人群": "MBA学生、有商业知识基础、目标MBB咨询",
+        "不适用": "本科生、完全零商业基础、时间紧迫者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["无Offer就退款", "系统培训", "案例训练"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 4.0,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.0,
+        "total": 19.5
+      },
+      "improvements": [
+        "补充D学员具体商学院名称、专业背景、工作经验",
+        "添加培训周期与阶段性里程碑",
+        "增加案例分析"从生涩到熟练"的具体转变示例",
+        "补充学员第一人称感受与难点攻克",
+        "优化结构：Bain选拔标准可前置，与学员培训内容呼应"
+      ]
+    },
+    {
+      "id": "main_001",
+      "type": "主条-完整指南",
+      "title": "北美大一新生投行求职完整指南：从零基础到拿到Summer Analyst Offer",
+      "title_formula": "{{地区}}{{目标人群}} + {{领域}}求职完整指南：从{{起点}}到{{目标}}",
+      "intro": "2025年9月大一新生面对投行招聘信息战，Goldman Sachs录取率仅1-5%。掌握Spring Week（大一春季）+Summer Analyst（大二暑期）时间线，完成大一行动清单（GPA 3.7+、Financial Modeling、Networking），即可提前两年锁定offer。",
+      "tldr": "投行招聘是信息战。大一新生需了解Spring Week（10-12月申请）和Summer Analyst（1-3月申请）流程，完成GPA、技能、Networking三大准备，避免只顾GPA、缺乏真实兴趣、Networking过晚三大陷阱。",
+      "outline": {
+        "h2": [
+          "大一就要开始焦虑了吗？",
+          "投行招聘的现实",
+          "招聘流程解析",
+          "重点投行信息",
+          "关键时间线",
+          "大一行动清单",
+          "常见陷阱与对策",
+          "面试技巧",
+          "最后的提醒",
+          "SageArk助你拿下顶尖投行岗位"
+        ],
+        "h3": [
+          "Spring Week",
+          "Summer Analyst",
+          "Assessment & Interview",
+          "Bulge Bracket Banks",
+          "Elite Boutiques",
+          "上学期（9-12月）",
+          "下学期（1-5月）",
+          "技术面试要点",
+          "行为面试黄金法则",
+          "综合竞争力培养",
+          "Technical Training"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "了解招聘流程与时间线",
+          "condition": "大一9-10月",
+          "tools": "本文指南",
+          "standard": "清楚Spring Week（10月申请）和Summer Analyst（1月申请）节点"
+        },
+        {
+          "step": "上学期（9-12月）准备",
+          "condition": "大一第一学期",
+          "tools": "GPA保持、自学Financial Modeling、CFA一级准备、Excel+Bloomberg、案例分析、Networking",
+          "standard": "GPA 3.7+、每周1个M&A案例、每月联系3-5位校友"
+        },
+        {
+          "step": "下学期（1-5月）冲刺",
+          "condition": "大一第二学期",
+          "tools": "简历+cover letter、面试准备、实习寻找、研究项目",
+          "standard": "个性化简历、技术+行为+市场面试题储备、Boutique投行实习"
+        },
+        {
+          "step": "Spring Week申请与面试",
+          "condition": "10-12月申请，2-3月项目",
+          "tools": "投行官网、校招、内推",
+          "standard": "部分投行50%参与者获得下一年Summer Analyst面试机会"
+        },
+        {
+          "step": "Summer Analyst申请与面试",
+          "condition": "1-3月申请，3-4月面试",
+          "tools": "投行官网、校招、内推",
+          "standard": "60-70% Return Rate（表现优异者拿到full-time return offer）"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "录取率数据",
+          "content": "Goldman Sachs Summer Analyst全球申请者录取率1-5%，某些年份2-3%",
+          "location": "投行招聘的现实",
+          "source": "行业数据"
+        },
+        {
+          "type": "薪资数据",
+          "content": "Summer Analyst薪资$6,500-10,000/月，纽约/旧金山含bonus更高",
+          "location": "招聘流程解析",
+          "source": "行业数据"
+        },
+        {
+          "type": "转正率数据",
+          "content": "Summer Analyst表现优异者60-70%机会拿到full-time return offer",
+          "location": "招聘流程解析",
+          "source": "行业数据"
+        },
+        {
+          "type": "具体时间节点",
+          "content": "Goldman Sachs Spring Week 10月28日开放、12月15日截止",
+          "location": "重点投行信息",
+          "source": "投行官网"
+        },
+        {
+          "type": "GPA要求",
+          "content": "Goldman Sachs要求GPA 3.7+",
+          "location": "重点投行信息",
+          "source": "投行官网"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "完善LinkedIn、开始networking",
+          "time": "9-10月"
+        },
+        {
+          "event": "Spring Week申请提交",
+          "time": "10-11月"
+        },
+        {
+          "event": "Spring Week面试",
+          "time": "12-1月"
+        },
+        {
+          "event": "Summer Analyst申请开放",
+          "time": "1-2月"
+        },
+        {
+          "event": "Spring Week项目进行",
+          "time": "2-3月"
+        },
+        {
+          "event": "Summer Analyst面试",
+          "time": "3-4月"
+        },
+        {
+          "event": "Summer Analyst offer发放",
+          "time": "4-5月"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "竞争极其激烈（录取率1-5%）、准备周期长、需强GPA+技能+Networking三重准备",
+        "适用人群": "北美大一新生、商科/经济/金融相关专业、有时间系统准备",
+        "不适用": "非北美留学生、大三大四已错过时间窗口、完全零基础短期冲刺者"
+      },
+      "cta": {
+        "primary": "联系SageArk",
+        "keywords": ["投行面试题库", "Financial Modeling速成课", "一对一申请指导"],
+        "action": "扫码添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 5.0,
+        "credibility": 5.0,
+        "executable": 5.0,
+        "readability": 4.5,
+        "title_ctr_potential": 4.5,
+        "total": 24.0
+      },
+      "improvements": [
+        "补充非target school学生的特殊策略",
+        "添加Spring Week具体内容与体验案例",
+        "增加大一行动清单的每月详细checklist",
+        "补充面试题库sample（技术+行为各2-3道）",
+        "优化CTA：提供免费资源下载（如时间线PDF）增强吸引力"
+      ]
+    },
+    {
+      "id": "main_002",
+      "type": "主条-行业新闻",
+      "title": "AI取代初级分析师，四大校招名额暴跌30%",
+      "title_formula": "{{技术/趋势}}取代{{岗位}} + {{具体影响}}{{数字}}%",
+      "intro": "2025年普华永道计划三年内大幅缩减美国校招，税务审计初级岗位削减32%，审计业务线缩减39%。AI接管基础工作、全球化分工深化、员工离职率创新低三重因素催生变革，求职者需积累综合商业知识、培养行业专长、积累高质量人脉。",
+      "tldr": "四大因AI、离岸中心、低离职率削减30%校招名额。普华永道税务审计初级岗位削减32-39%，新型人才需求转向数据科学家、AI专家、深厚行业洞察专业顾问。求职者应对：综合商业知识、行业专长、高质量人脉。",
+      "outline": {
+        "h2": [
+          "引言：在咨询行业，入门票正变得前所未有的昂贵",
+          "四大裁减校招名额背后：AI重塑咨询业人才格局",
+          "三重因素催生变革",
+          "新型人才画像浮现",
+          "求职者的应对之道",
+          "变革已至，适者生存",
+          "SageArk带你稳进顶尖咨询管理公司"
+        ],
+        "h3": [
+          "人才金字塔正在重构",
+          "Technical Training",
+          "综合竞争力培养",
+          "Behavioral面试培训",
+          "长期引导与系统性成长"
+        ]
+      ],
+      "method_steps": [
+        {
+          "step": "积累综合商业知识，理解全链路价值",
+          "condition": "不再满足单点型人才",
+          "tools": "系统学习商业战略、市场营销、产品开发、渠道管理",
+          "standard": "看懂商业链条运作+全局视野+不同场景提出价值建议"
+        },
+        {
+          "step": "培养行业专长，深耕细分领域",
+          "condition": "泛泛商科背景贬值",
+          "tools": "选定行业（医疗/金融/科技）长期积累",
+          "standard": "某一行业深度洞察+经验知识积累"
+        },
+        {
+          "step": "积累高质量人脉，转化为高端商业价值",
+          "condition": "基础岗位自动化替代",
+          "tools": "主动建立维护高质量人脉网络",
+          "standard": "资源整合+价值链接+协作转化商业价值"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "公司削减数据",
+          "content": "普华永道2025-2028年税务审计初级岗位削减32%，审计业务线削减39%",
+          "location": "人才金字塔正在重构",
+          "source": "普华永道内部文件"
+        },
+        {
+          "type": "行业观察",
+          "content": ""AI正在承担起过去需要整个初级团队才能完成的任务"",
+          "location": "三重因素",
+          "source": "行业观察者"
+        },
+        {
+          "type": "职级变化",
+          "content": "普华永道AI业务负责人：预期新员工三年内承担现在经理级别工作",
+          "location": "新型人才画像",
+          "source": "普华永道负责人访谈"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "普华永道宣布削减计划",
+          "time": "2025年"
+        },
+        {
+          "event": "2025-2028年逐步削减",
+          "time": "三年期间"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "入门门槛大幅提高、传统岗位持续减少、AI替代基础工作不可逆",
+        "适用人群": "有志于四大咨询的求职者、愿意提升综合能力的学生",
+        "不适用": "只想做基础工作、不愿学习新技能、短期功利求职者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["综合竞争力培养", "Technical Training", "无Offer就退款"],
+        "action": "添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 5.0,
+        "credibility": 4.5,
+        "executable": 4.0,
+        "readability": 4.5,
+        "title_ctr_potential": 5.0,
+        "total": 23.0
+      },
+      "improvements": [
+        "补充其他三家（德勤、安永、毕马威）削减数据对比",
+        "添加具体AI工具名称与应用场景案例",
+        "增加"新型人才"具体技能要求清单",
+        "补充求职者转型成功案例（从传统→新型）",
+        "优化标题：30%来源不明确，需注明"普华永道计划削减"更精准"
+      ]
+    },
+    {
+      "id": "main_003",
+      "type": "主条-行业新闻",
+      "title": "McKinsey、Bain和EY校招时间延后！咨询行业传统校招模式转向JIT模式？",
+      "title_formula": "{{公司名列表}} + {{事件}}！{{行业}}{{模式}}转向{{新模式}}？",
+      "intro": "2025年咨询行业招聘节奏被打乱：Bain招聘延至2026年1月、EY推迟至2026年1月、McKinsey大幅延后关闭时间。传统"提前两年锁定应届生"模式转向Just-in-Time招聘，求职者需实时跟踪、快速反应，提前布局。",
+      "tldr": "MBB、EY等2025年校招大幅延后（Bain/EY延至2026年1月，McKinsey延后关闭时间），咨询业从结构化招聘转向JIT模式。原因：客户需求不确定、员工流动率下降、签证宏观风险增加。求职者需主动建立HR校友联系、实时跟踪岗位。",
+      "outline": {
+        "h2": [
+          "咨询行业的招聘节奏，被"打乱"了",
+          "现象背后：从结构化到"按需"",
+          "变化背后的逻辑",
+          "招聘逻辑重构，咨询求职需提前布局",
+          "SageArk带你稳进顶尖咨询管理公司"
+        ],
+        "h3": [
+          "客户需求的不确定性",
+          "员工流动率下降与内部人力盘活变动减缓",
+          "签证、宏观经济、合规风险增加决策成本",
+          "四大培训模块"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "实时跟踪招聘信息",
+          "condition": "JIT模式下岗位开放随机",
+          "tools": "企业官网、求职App、留学生社群、LinkedIn",
+          "standard": "快速反应、不错过短窗口期"
+        },
+        {
+          "step": "主动建立与HR、校友的长期联系",
+          "condition": "单靠校园活动易错过机会",
+          "tools": "Coffee chat、校友会、行业活动",
+          "standard": "长期维护关系、获取内部信息"
+        },
+        {
+          "step": "系统性、长远的求职规划",
+          "condition": "机会更分散、更随机",
+          "tools": "明确方向（留美/回国/加拿大）、找准定位、制定路径",
+          "standard": "提前布局、从容应对"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "招聘延后数据",
+          "content": "Bain AC/Consultant岗位延至2026年1月，EY本科生招聘2026年1月开放，McKinsey延后关闭时间",
+          "location": "招聘节奏被打乱",
+          "source": "公司公告"
+        },
+        {
+          "type": "模式转变",
+          "content": "从"提前两年锁定应届生"→Just-in-Time招聘",
+          "location": "现象背后",
+          "source": "行业观察"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "传统秋招启动",
+          "time": "每年9月"
+        },
+        {
+          "event": "2025年MBB、EY招聘延后",
+          "time": "延至2026年1月"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "招聘窗口更短更随机、信息差加大、不确定性上升",
+        "适用人群": "留学生、有灵活求职时间、能快速反应的求职者",
+        "不适用": "只依赖校园招聘、不主动获取信息、无法快速调整计划者"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["系统培训", "无Offer就退款", "提前布局"],
+        "action": "添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.5,
+        "executable": 4.0,
+        "readability": 4.0,
+        "title_ctr_potential": 4.5,
+        "total": 21.5
+      },
+      "improvements": [
+        "补充BCG、德勤等其他咨询公司招聘动态",
+        "添加"JIT模式"具体定义与其他行业案例",
+        "增加求职者应对JIT模式的具体工具推荐（哪些App、社群）",
+        "补充历史对比数据（往年招聘开放时间）",
+        "优化标题：去掉"？"使用肯定语气更有冲击力"
+      ]
+    },
+    {
+      "id": "main_004",
+      "type": "主条-行业新闻",
+      "title": "BCG联手Pencil，奉上AI营销规模化落地方案！",
+      "title_formula": "{{公司A}}联手{{公司B}} + 奉上{{方案名称}}！",
+      "intro": "BCG携手Pencil建立战略合作，解决企业AI营销规模化困境。针对战略缺位、组织掣肘、价值模糊三大痛点，BCG构建"铁三角"：顶层战略设计（AI愿景融入整体战略）、组织变革赋能（重新设计流程）、价值实现护航（量化ROI）。",
+      "tldr": "BCG与Pencil合作解决AI营销规模化难题。BCG诊断三大痛点：战略缺位、组织掣肘、价值模糊。解决方案：顶层战略设计+组织变革赋能+价值实现护航。咨询先行、价值为本、生态协作是AI营销决胜关键。",
+      "outline": {
+        "h2": [
+          "引言：AI营销规模化出现困境？",
+          "BCG诊断：企业AI营销的三大"规模化"痛点",
+          "咨询引领，构建规模化落地的"铁三角"",
+          "BCG的价值主张：超越技术，驾驭转型",
+          "AI营销决胜关键：咨询伙伴合作",
+          "SageArk带你稳进顶尖咨询管理公司"
+        ],
+        "h3": [
+          "顶层战略设计者",
+          "组织变革赋能者",
+          "价值实现护航者",
+          "咨询先行",
+          "价值为本",
+          "生态协作",
+          "四大培训模块"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "顶层战略设计",
+          "condition": "AI愿景目标融入整体战略",
+          "tools": "BCG战略咨询",
+          "standard": "明确AI价值环节+优先级+分阶段路径图+KPI"
+        },
+        {
+          "step": "组织变革赋能",
+          "condition": "适应AI驱动运作",
+          "tools": "重新设计流程、决策机制、团队协作",
+          "standard": "数据驱动+敏捷实验文化"
+        },
+        {
+          "step": "价值实现护航",
+          "condition": "量化AI贡献",
+          "tools": "科学框架定义量化",
+          "standard": "效率（速度、人力）、效果（转化率、品牌）、成本节约可量化"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "高管引用",
+          "content": "BCG全球AI负责人Nicolas de Bellefonds："CMO核心压力从'证明AI可行'转向'证明AI能在全业务范围创造持续、可衡量的价值'"",
+          "location": "BCG诊断",
+          "source": "BCG高管访谈"
+        },
+        {
+          "type": "合作方引用",
+          "content": "Pencil CEO Will Hanschell："BCG的战略指引至关重要，技术只有在清晰蓝图和强组织保障下才能释放规模化威力"",
+          "location": "BCG价值主张",
+          "source": "Pencil CEO访谈"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "BCG与Pencil建立战略合作",
+          "time": "2025年（具体未提及）"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "AI营销规模化需长周期、需组织变革配合、需持续投入",
+        "适用人群": "企业CMO、营销负责人、寻求AI营销突破的公司",
+        "不适用": "小微企业（无规模化需求）、技术资源匮乏企业、不愿组织变革企业"
+      },
+      "cta": {
+        "primary": "加入SageArk",
+        "keywords": ["系统培训", "无Offer就退款", "进入BCG"],
+        "action": "添加联系方式"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.5,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.0,
+        "total": 20.5
+      },
+      "improvements": [
+        "补充Pencil公司背景与核心技术介绍",
+        "添加具体客户案例（哪家企业成功规模化AI营销）",
+        "增加"铁三角"方案的具体实施周期与成本预估",
+        "补充与纯技术方案的对比优势数据",
+        "优化标题："奉上"口吻偏软文，改为"发布/推出"更中立"
+      ]
+    },
+    {
+      "id": "main_005",
+      "type": "主条-清单指南",
+      "title": "想进投行？低年级留学生必须知道的3个先手机会",
+      "title_formula": "想进{{行业}}？{{目标人群}}必须知道的{{数字}}个{{类型}}",
+      "intro": "低年级留学生想进投行，需把握3个先手机会：①多样尝试找最佳赛道（社团+Exploratory Program+Sophomore Summer Internship）；②练好基本功补专业技能短板（财务建模+case competition）；③Networking铺路挖掘机遇（大二前开始reach out避开高峰期）。",
+      "tldr": "低年级投行求职3个先手机会：①多样尝试（社团+Exploratory Program+Sophomore Summer Internship）发现兴趣赛道；②练基本功（财务建模+逻辑思维+沟通表达）补技能短板；③Networking（大二前开始）避开高峰期挖掘内推机会。",
+      "outline": {
+        "h2": [
+          "导语",
+          "PART 01 多样尝试，找到自己的最佳赛道",
+          "PART 02 练好基本功，补齐专业技能短板",
+          "PART 03 Networking铺路，靠人脉挖掘机遇"
+        ],
+        "h3": []
+      },
+      "method_steps": [
+        {
+          "step": "多样尝试，找到最佳赛道",
+          "condition": "大一阶段",
+          "tools": "社团活动、Exploratory Program、Sophomore Summer Internship",
+          "standard": "发现真正感兴趣领域+结识学长学姐+Networking对象"
+        },
+        {
+          "step": "练好基本功，补齐专业技能短板",
+          "condition": "课余时间",
+          "tools": "财务建模课程、PPT表达力、case competition、Technical Skill+Soft Skill",
+          "standard": "快速完成财务建模+熟练拆解Deal分析（投行）/逻辑思维+商业洞察+沟通表达（咨询）"
+        },
+        {
+          "step": "Networking铺路，靠人脉挖掘机遇",
+          "condition": "大二前开始",
+          "tools": "联系学长学姐、行业分享会、导师沟通",
+          "standard": "找到方向+获得内推机会+避开大二高峰期"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "项目信息",
+          "content": "Exploratory Program向大一大二友好，BB行项目涵盖Insight/Diversity/Women's/Leadership Program",
+          "location": "PART 01",
+          "source": "投行项目介绍"
+        },
+        {
+          "type": "能力要求",
+          "content": "投行需财务建模+Deal分析，咨询需逻辑思维+商业洞察+沟通表达",
+          "location": "PART 02",
+          "source": "行业标准"
+        },
+        {
+          "type": "求职建议",
+          "content": "北美求职信息差是最大隐形壁垒，Networking比刷题更重要",
+          "location": "PART 03",
+          "source": "经验总结"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "大一阶段：多样尝试+Exploratory Program申请",
+          "time": "大一全年"
+        },
+        {
+          "event": "大二前：开始Networking（避开高峰）",
+          "time": "大二前"
+        },
+        {
+          "event": "大二暑期：Sophomore Summer Internship",
+          "time": "大二暑期"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "低年级资源有限、时间分配需平衡学业、Networking可能无回应",
+        "适用人群": "大一大二留学生、目标投行咨询、愿意提前布局",
+        "不适用": "大三大四已错过时间窗口、完全零基础无方向、不愿社交Networking者"
+      },
+      "cta": {
+        "primary": "添加职业导师",
+        "keywords": ["量身定制求职策略", "高效冲刺"],
+        "action": "扫码添加导师"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 4.0,
+        "executable": 4.5,
+        "readability": 4.5,
+        "title_ctr_potential": 4.5,
+        "total": 21.5
+      },
+      "improvements": [
+        "补充具体Exploratory Program申请时间线与要求",
+        "添加财务建模课程推荐资源（Coursera/Wharton Online等）",
+        "增加Networking具体话术模板与邮件示例",
+        "补充case competition推荐平台与参赛流程",
+        "优化排版：图片过多（全图片）可增加文字内容丰富度"
+      ]
+    },
+    {
+      "id": "main_006",
+      "type": "主条-学长访谈",
+      "title": "学长访谈：非target school，怎么打破学历门槛上岸量化咨询投行",
+      "title_formula": "学长访谈：{{痛点/劣势}} + 怎么{{动作}}{{目标}}",
+      "intro": "NYU毕业Jason学长从非target school进入JP Morgan IBD，分享7个关键经验：①学历影响但非决定因素（更早准备+每步扎实）；②简历对标JD精简聚焦（2-3条对口项目+具体成果）；③真诚有准备Networking（具体问题破冰）；④行为面试展示思考过程；⑤拒绝是校准方向机会；⑥找职业导师拉清晰路径；⑦越早准备机会越多。",
+      "tldr": "NYU Jason学长非target进JP Morgan经验：①学历有影响需更早准备；②简历对标JD删无关经历；③Networking真诚有准备具体问题；④行为面试展示思考过程非背稿；⑤拒绝是校准方向；⑥找导师拉路径；⑦顶尖机会来得早。",
+      "outline": {
+        "h2": [
+          "学长档案",
+          "Q1 非Target学校真的会影响求职吗？",
+          "Q2 简历很普通，怎么吸引HR注意？",
+          "Q3 不会Networking，该怎么开始？",
+          "Q4 行为面试总是讲不好，有什么诀窍？",
+          "Q5 被拒太多次，已经开始内耗了",
+          "Q6 应该如何开始准备呢？",
+          "Q7 什么时候准备是最佳时机"
+        ],
+        "h3": []
+      },
+      "method_steps": [
+        {
+          "step": "非target学校应对",
+          "condition": "HR默认"可能不行"",
+          "tools": "更早开始准备、简历到技术到面试每步扎实",
+          "standard": "争取被看到的机会+多面试机会"
+        },
+        {
+          "step": "简历对标JD精简聚焦",
+          "condition": "删除无关经历",
+          "tools": "只留2-3条对口项目（建模、Python、财务估值）",
+          "standard": "用具体成果和技能点写"实"、看起来"正合适""
+        },
+        {
+          "step": "Networking真诚有准备",
+          "condition": "避免大而泛问题",
+          "tools": "具体说明在探索什么路径+看到对方什么经历想请教",
+          "standard": "具体、真诚、有问题"
+        },
+        {
+          "step": "行为面试展示思考过程",
+          "condition": "不背稿子",
+          "tools": "用自然方式表达项目决策、困难、学到什么",
+          "standard": "让面试官看到"我怎么做事、怎么思考""
+        },
+        {
+          "step": "拒绝是校准方向",
+          "condition": "被拒10+次",
+          "tools": "每次拒绝作为"提示我还差什么"的机会",
+          "standard": "不内耗、发现不足、等我变得更好"
+        },
+        {
+          "step": "找职业导师拉清晰路径",
+          "condition": "看攻略越看越乱",
+          "tools": "职业导师帮拉路径（何时刷题、何时面试、如何邮件、哪些经历写简历）",
+          "standard": "有方向感+坚持走下去"
+        },
+        {
+          "step": "越早准备越好",
+          "condition": "顶尖机会卡得很早",
+          "tools": "大二上开始投递量化投行暑期实习",
+          "standard": "当下就是最佳时机"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "学长背景",
+          "content": "毕业院校NYU，现任职JP Morgan IBD入职2年",
+          "location": "学长档案",
+          "source": "学长信息"
+        },
+        {
+          "type": "经验quote",
+          "content": ""HR没听说过我的学校，甚至会默认你'可能不行'"",
+          "location": "Q1",
+          "source": "学长原话"
+        },
+        {
+          "type": "拒绝经历",
+          "content": ""我之前也被拒了10+次"",
+          "location": "Q5",
+          "source": "学长原话"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "NYU本科期间准备",
+          "time": "未提及具体"
+        },
+        {
+          "event": "被拒10+次",
+          "time": "求职过程中"
+        },
+        {
+          "event": "进入JP Morgan IBD",
+          "time": "毕业后"
+        },
+        {
+          "event": "入职2年",
+          "time": "至访谈时"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "非target学校需更早更多准备、拒绝次数多、Networking可能被拒",
+        "适用人群": "非target学校学生、愿意提前准备、不怕被拒、目标投行咨询",
+        "不适用": "target学校学生（不需要太多补偿策略）、不愿长期准备、心态脆弱易内耗者"
+      },
+      "cta": {
+        "primary": "添加SageArk职业导师",
+        "keywords": ["规划路径", "一起聊聊你的情况"],
+        "action": "扫码添加导师"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 5.0,
+        "executable": 5.0,
+        "readability": 5.0,
+        "title_ctr_potential": 4.5,
+        "total": 24.0
+      },
+      "improvements": [
+        "补充Jason学长具体GPA、实习经历等硬背景",
+        "添加简历before/after对比示例",
+        "增加Networking邮件具体模板与回复率数据",
+        "补充Jason从拒绝到成功的具体时间线",
+        "优化排版：全图片可增加文字版方便阅读与SEO"
+      ]
+    },
+    {
+      "id": "main_007",
+      "type": "主条-观点文章",
+      "title": "求职底层逻辑：企业招聘不是在招人，而是在进行一场投资",
+      "title_formula": "{{主题}}底层逻辑：{{颠覆性观点}}",
+      "intro": "企业招聘本质是投资，看重未来回报而非眼前能力。咨询投行更关注候选人长期创造持续回报潜力、快速适应复杂环境能力。企业用人看潜力不看资历（软实力决定上限），SageArk通过改变成长模式、技能体系构建、高质量人脉运营、失败韧性磨练，将普通背景学生塑造为跨界全能型人才。",
+      "tldr": "招聘是投资，企业要未来回报非当下能力。看潜力不看资历，软实力决定上限。SageArk培养：①改变成长模式（前瞻决策）；②技能体系构建（提升学习速度）；③高质量人脉运营（野蛮生长）；④韧性磨练（失败转化进步）；⑤硬技能+软实力（系统性思维/沟通/管理/领导力）全面竞争力+Offer保障。",
+      "outline": {
+        "h2": [
+          "导语",
+          "PART 01 招聘是投资，企业要的是未来回报",
+          "PART 02 企业用人看本质，看潜力不看资历",
+          "PART 03 从专才到全能，展现跨界竞争力"
+        ],
+        "h3": []
+      },
+      "method_steps": [
+        {
+          "step": "理解招聘是投资思维",
+          "condition": "咨询投行招聘本质",
+          "tools": "本文观点",
+          "standard": "长期为公司创造持续回报潜力+复杂环境突围开辟盈利增长点"
+        },
+        {
+          "step": "培养软实力决定上限",
+          "condition": "硬技术是门槛",
+          "tools": "SageArk系统训练",
+          "standard": "快速学习+适应+持续提升能力+全新挑战迅速弥补知识空缺"
+        },
+        {
+          "step": "改变成长模式",
+          "condition": "从本质改变",
+          "tools": "SageArk核心优势",
+          "standard": "指明方向+前瞻决策能力+技能体系构建+学习速度提升+高质量人脉运营+失败韧性磨练"
+        },
+        {
+          "step": "打造全面竞争力",
+          "condition": "硬技能+软实力叠加",
+          "tools": "顶级跨领域硬技能+系统性软实力（系统性思维/沟通/管理/领导力）",
+          "standard": "普通背景与藤校牛剑比肩甚至超越"
+        },
+        {
+          "step": "展现跨界竞争力",
+          "condition": "单一技能无法满足",
+          "tools": "丰富case mock训练（逻辑框架到实战模拟）",
+          "standard": "不同领域灵活切换+应对多重挑战+快速学习跨领域整合"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "SageArk学员转变",
+          "content": ""不少学员刚报名时缺乏软实力、专业背景未必相关，经系统训练短时间掌握行业知识方法，面试展现成长路径快速适应力，最终脱胎换骨呈现精英型profile"",
+          "location": "PART 02",
+          "source": "SageArk案例"
+        },
+        {
+          "type": "培养体系",
+          "content": "SageArk核心优势：改变成长模式+技能体系构建+高质量人脉运营+失败韧性+硬技能软实力全面性+顶尖企业Offer保障",
+          "location": "PART 02",
+          "source": "SageArk介绍"
+        },
+        {
+          "type": "跨界竞争力",
+          "content": ""丰富case mock训练覆盖逻辑框架到实战模拟，零基础或背景不相关学员也能系统化训练掌握行业知识技能"",
+          "location": "PART 03",
+          "source": "SageArk方法"
+        }
+      ],
+      "timeline": [],
+      "risks_boundaries": {
+        "risks": "培养周期需时间投入、需改变固有思维模式、需接受失败磨练",
+        "适用人群": "愿意长期投入、接受系统训练、目标顶尖企业、背景普通想逆袭",
+        "不适用": "只想短期速成、不愿改变思维模式、无法接受失败挫折、只想刷题应试"
+      },
+      "cta": {
+        "primary": "扫码添加企微",
+        "keywords": ["职业辅导", "面试技巧指导", "能力深度挖掘", "打破职场瓶颈"],
+        "action": "扫码添加企微"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.0,
+        "credibility": 3.5,
+        "executable": 3.5,
+        "readability": 4.0,
+        "title_ctr_potential": 4.5,
+        "total": 19.5
+      },
+      "improvements": [
+        "补充具体学员转变before/after数据对比",
+        "添加"招聘是投资"的行业数据支撑（如企业招聘成本、培养周期ROI）",
+        "增加跨界竞争力具体技能清单与培养路径",
+        "补充导师一对一辅导具体案例截图",
+        "优化排版：全图片+文字稀少，需增加文字内容提升SEO与可读性"
+      ]
+    },
+    {
+      "id": "main_008",
+      "type": "主条-清单指南",
+      "title": "抢跑秋招季：做好这3个准备，助你斩获心仪offer",
+      "title_formula": "抢跑{{时间/事件}}：做好这{{数字}}个{{类型}} + 动词短语",
+      "intro": "2023-2024年超50万国际生赴美，名企HC被砍，秋招提前1-2个月（7月开放、8-10月面试）。想抢占offer需3个准备：①提早准备快人一步（关注官网、社群、App减少信息差）；②简历精准对齐（STAR法则+建立素材库+匹配度高）；③投递广撒网抢先手（前期广投验证简历+内推校招群多渠道）。",
+      "tldr": "秋招提前1-2个月，3个准备：①提早准备（多关注官网/社群/App减少信息差）；②简历精准对齐（建立素材库+STAR法则+匹配度高）；③投递广撒网抢先手（前期广投验证简历+多渠道内推校招群）。先出手先赢一轮。",
+      "outline": {
+        "h2": [
+          "PART 01 提早准备，快人一步",
+          "PART 02 简历不止要亮，更要"精准对齐"",
+          "PART 03 投递不仅要广撒网，更要抢先手",
+          "PART 04 如何通过SageArk，拿下顶级咨询 offer？"
+        ],
+        "h3": [
+          "Technical Training",
+          "综合竞争力培养",
+          "Behavioral面试培训",
+          "长期引导与系统性成长"
+        ]
+      },
+      "method_steps": [
+        {
+          "step": "提早准备，快人一步",
+          "condition": "秋招提前1-2个月",
+          "tools": "企业官网、求职社交媒体、留学生社群、求职App",
+          "standard": "简历投递、推荐信、内推、coffee chat、校招活动提前准备+减少信息差"
+        },
+        {
+          "step": "简历精准对齐",
+          "condition": "避免"内容丰富但不聚焦"",
+          "tools": "建立简历素材库+STAR法则表达",
+          "standard": "将过往实习、项目、科研、竞赛、证书归类+讲清推动结果+结构清晰重点明确匹配度高"
+        },
+        {
+          "step": "投递广撒网抢先手",
+          "condition": "头部企业先到先得",
+          "tools": "内推、校招群、企业官网多渠道",
+          "standard": "前期广投获取面试邀约+观察哪些岗位有回应+验证简历表现力+低成本试错"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "留学生数据",
+          "content": "2023-2024年超50万名国际生赴美，全球经济下行，美国名企HC被砍",
+          "location": "引言",
+          "source": "留学数据"
+        },
+        {
+          "type": "秋招时间变化",
+          "content": "今年秋招投行、资管、私募提前1-2个月，7月开放申请，8-10月面试，9月启动变为7月上线、8月筛人、9月约面、10月满位",
+          "location": "引言",
+          "source": "行业观察"
+        }
+      ],
+      "timeline": [
+        {
+          "event": "秋招申请开放",
+          "time": "7月（提前1-2个月）"
+        },
+        {
+          "event": "简历筛选",
+          "time": "8月"
+        },
+        {
+          "event": "面试约见",
+          "time": "9月"
+        },
+        {
+          "event": "岗位满位",
+          "time": "10月"
+        }
+      ],
+      "risks_boundaries": {
+        "risks": "秋招提前节奏快、信息差大、竞争激烈HC减少",
+        "适用人群": "留学生、目标投行咨询资管、愿意提前准备",
+        "不适用": "不关注信息更新、准备滞后、不愿广投试错者"
+      },
+      "cta": {
+        "primary": "扫码添加导师微信",
+        "keywords": ["简历修改", "一对一辅导支持", "快人一步"],
+        "action": "扫码添加导师"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 4.5,
+        "credibility": 4.0,
+        "executable": 4.5,
+        "readability": 4.5,
+        "title_ctr_potential": 4.5,
+        "total": 22.0
+      },
+      "improvements": [
+        "补充具体求职App与社群推荐（哪些平台最有效）",
+        "添加简历素材库建立具体模板与示例",
+        "增加STAR法则具体应用案例（before/after对比）",
+        "补充内推获取具体渠道与成功率数据",
+        "优化排版：增加文字版内容方便SEO与阅读体验"
+      ]
+    },
+    {
+      "id": "main_009",
+      "type": "主条-观点文章",
+      "title": "AI浪潮之下，投行金融人应该如何建立职业护城河",
+      "title_formula": "{{技术/趋势}}之下 + {{目标人群}}应该如何{{动作}}",
+      "intro": "【注：本文仅为图片内容，无法提取完整文字信息】",
+      "tldr": "【文章内容为纯图片，无法提取结构化信息】",
+      "outline": {
+        "h2": ["【纯图片内容，无法提取】"],
+        "h3": []
+      },
+      "method_steps": [],
+      "evidence": [],
+      "timeline": [],
+      "risks_boundaries": {
+        "risks": "【无法提取】",
+        "适用人群": "【无法提取】",
+        "不适用": "【无法提取】"
+      },
+      "cta": {
+        "primary": "【无法提取】",
+        "keywords": [],
+        "action": "【无法提取】"
+      },
+      "metrics": {
+        "reading": "【待补】",
+        "likes": "【待补】",
+        "favorites": "【待补】",
+        "lead_conversion": "【待补】"
+      },
+      "scores": {
+        "value_density": 0,
+        "credibility": 0,
+        "executable": 0,
+        "readability": 0,
+        "title_ctr_potential": 4.0,
+        "total": 4.0
+      },
+      "improvements": [
+        "将图片内容转化为文字版便于阅读与分析",
+        "补充完整文章结构与论点",
+        "添加具体方法步骤与案例",
+        "优化为文字+图片混合排版提升SEO",
+        "补充AI对投行金融人具体影响的数据与案例"
+      ]
+    }
+  ],
+  "summary": {
+    "top_performers": {
+      "highest_score_main": {
+        "id": "main_001",
+        "title": "北美大一新生投行求职完整指南",
+        "score": 24.0,
+        "reason": "信息密度极高、数据充分、可执行性强、结构完整、时间线清晰"
+      },
+      "highest_score_sub": {
+        "id": "sub_007",
+        "title": "捷报｜DRW年薪300w",
+        "score": 23.0,
+        "reason": "薪资吸引力强、背景描述完整、方法论清晰、标题点击率高"
+      }
+    },
+    "common_strengths": [
+      "真实案例与数据支撑（Offer截图、公司信息、薪资数据）",
+      "SageArk培训体系一致性强（四大模块重复率高，形成品牌记忆）",
+      "标题公式化便于复用",
+      "CTA统一明确（加企微、无Offer退款）"
+    ],
+    "common_weaknesses": [
+      "学员具体背景信息不足（GPA、学校tier、初始水平缺失率60%）",
+      "培训周期与阶段里程碑模糊（80%文章未提及具体时间）",
+      "学员第一人称quote缺失（真实感不足）",
+      "指标数据全部【待补】（阅读/点赞/线索转化）",
+      "部分文章排版为纯图片，不利于SEO与文字版阅读"
+    ],
+    "best_practices": {
+      "title_formula_main": "{{地区/人群}} + {{领域}}完整指南/{{技术}}取代{{岗位}}+数字%/{{公司A}}联手{{公司B}}/{{主题}}底层逻辑",
+      "title_formula_sub": "捷报｜{{痛点/优势}} + {{公司名}} + {{薪资/年份}} Offer",
+      "intro_best": "用具体数据+痛点+转折+结果 ≤80字（如：sub_001、main_001）",
+      "evidence_best": "官方数据+学员背景+薪资数据+时间节点四项齐全（如：sub_007、main_001）"
+    }
+  }
+}
